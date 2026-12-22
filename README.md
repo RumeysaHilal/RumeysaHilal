@@ -4,7 +4,7 @@ I'm a computer engineer and an MSc student in Artificial Intelligence and Data E
  
 - 🔭 I'm currently a scholarship researcher in a TÜBİTAK 3501 project on explainable AI and digital twins for smart building energy management.
 - 🌱 I'm currently learning about LLM-based AI agents.
-- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/rumeysa-hilal-sevinc/) | [Email](mailto:rumeysahilalsevinc@gmail.com)
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/rumeysa-hilal-sevinc/)
  
 ## Featured Projects
  
